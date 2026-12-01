@@ -18,6 +18,37 @@ Use strokeRect() for a rectangle.
 Use arc() for a circle.
 Display the drawn shape on the canvas.
 PROGRAM
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JS Drawing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>JavaScript Drawing Application</h2>
+
+  <div class="controls">
+    <label for="shape">Shape:</label>
+    <select id="shape">
+  <option value="freehand">Freehand</option>
+  <option value="line">Line</option>
+  <option value="rectangle">Rectangle</option>
+  <option value="circle">Circle</option>
+</select>
+    <button id="clearBtn">Clear</button>
+  </div>
+
+  <canvas id="canvas" width="700" height="450"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
 OUTPUT
+
+![alt text](image.png)
+
 RESULT
 A JavaScript-based drawing application was successfully developed using HTML5 Canvas. The application enables users to draw Lines, Rectangles, and Circles interactively using mouse events.
